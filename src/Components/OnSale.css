@@ -1,0 +1,127 @@
+.onsale-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.onsale-header {
+  text-align: center;
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sale-badge-large {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  padding: 6px 16px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.25);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.onsale-header h1 {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: #111;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.onsale-header p {
+  color: #555;
+  font-size: 1.1rem;
+  max-width: 600px;
+}
+
+.sale-card {
+  border-color: rgba(239, 68, 68, 0.15);
+}
+
+.sale-card:hover {
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.sale-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  box-shadow: 0 4px 8px rgba(239, 68, 68, 0.2);
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.original-price {
+  color: #a0aec0;
+  text-decoration: line-through;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.discounted-price {
+  color: #ef4444;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.sale-btn {
+  background: #ef4444;
+}
+
+.sale-btn:hover {
+  background: #dc2626;
+}
+
+.sale-modal-category {
+  color: #ef4444 !important;
+  font-weight: 800 !important;
+}
+
+.modal-price-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.modal-orig-price {
+  color: #a0aec0;
+  text-decoration: line-through;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.modal-disc-price {
+  color: #ef4444;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.sale-modal-btn {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.25);
+}
+
+.sale-modal-btn:hover {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%) !important;
+}
